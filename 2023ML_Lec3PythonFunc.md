@@ -1,3 +1,4 @@
+``` python
 import math
 
 def myFunction() :
@@ -26,3 +27,5 @@ while True: # 무한 루프
     
     빗변 = 빗변계산(밑변, 높이)
     print('이 삼각형의 빗변은 ', 빗변, '입니다.')
+
+```

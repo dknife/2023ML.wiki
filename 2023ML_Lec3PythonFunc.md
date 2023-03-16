@@ -1,3 +1,4 @@
+[[수업으로|https://github.com/dknife/2023ML]]
 ``` python
 import math
 
